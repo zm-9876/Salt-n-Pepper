@@ -1,0 +1,27 @@
+
+.customfont{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.min-w-btn{
+    min-width: 150px;
+}
+.img-custom {
+  width: 100%;
+  max-width: 500px;
+  height: auto; 
+  display: block;    
+}
+.branches-img{
+    width: 450px;
+    height: 250px;
+}
+.foot-links{
+    text-decoration: none;
+}
+.letters{
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+.card-letter{
+    font-size: 20px
+}

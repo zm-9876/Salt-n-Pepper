@@ -1,0 +1,875 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Assignment 10</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet" />
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+
+<body class="bg-black">
+    <div>
+        <nav class="navbar navbar-expand-lg bg-black navbar-dark p-2">
+            <div class="container-fluid">
+                <a class="navbar-brand ps-8" href="#"><img src="./Media/39.jpeg" alt="" /></a>
+
+                <div class="d-none d-lg-flex">
+                    <ul class="navbar-nav gap-4 align-items-center">
+                        <li class="nav-type">
+                            <a class="nav-link text-white" href="#">Home</a>
+                        </li>
+
+                        <li class="nav-type">
+                            <a class="nav-link text-white" href="#">About Us</a>
+                        </li>
+
+                        <li class="nav-type">
+                            <a class="nav-link text-white" href="#">Publications</a>
+                        </li>
+
+                        <li class="nav-type">
+                            <button class="btn btn-outline-light rounded-pill p-2 btn-no-hover min-w-btn">
+                                Get a Franchise
+                            </button>
+                        </li>
+
+                        <li class="nav-type">
+                            <button
+                                class="btn btn-danger d-inline-flex align-items-center gap-2 rounded-pill p-2 min-w-btn">
+                                Order Online
+                                <span class="bg-white rounded-circle d-flex align-items-center justify-content-center"
+                                    style="width: 24px; height: 24px">
+                                    <i class="bi bi-arrow-right text-danger"></i>
+                                </span>
+                            </button>
+                        </li>
+                    </ul>
+                </div>
+
+                <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="offcanvas"
+                    data-bs-target="#sideMenu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+        </nav>
+
+        <div class="offcanvas offcanvas-end bg-dark navbar-dark d-lg-none" id="sideMenu">
+            <div class="offcanvas-header">
+                <h5 class="offcanvas-title">Menu</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+            </div>
+
+            <div class="offcanvas-body">
+                <ul class="navbar-nav gap-4">
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#">Publications</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <button class="btn btn-outline-light rounded-pill w-100">
+                            Primary
+                        </button>
+                    </li>
+
+                    <li class="nav-item">
+                        <button
+                            class="btn btn-danger rounded-pill w-100 d-flex justify-content-between align-items-center">
+                            Primary
+                            <span class="bg-white rounded-circle d-flex align-items-center justify-content-center"
+                                style="width: 24px; height: 24px">
+                                <i class="bi bi-arrow-right text-danger"></i>
+                            </span>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+<!-- Caroucel Start -->
+
+        <div id="demo" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#demo" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#demo" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#demo" data-bs-slide-to="2"></button>
+                <button type="button" data-bs-target="#demo" data-bs-slide-to="3"></button>
+                <button type="button" data-bs-target="#demo" data-bs-slide-to="4"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item">
+                    <img src="./Media/6.jpeg" alt="Los Angeles" class="d-block w-100" />
+                </div>
+                <div class="carousel-item">
+                    <img src="./Media/7.jpeg" alt="Los Angeles" class="d-block w-100" />
+                </div>
+                <div class="carousel-item">
+                    <img src="./Media/8.jpeg" alt="Los Angeles" class="d-block w-100" />
+                </div>
+                <div class="carousel-item">
+                    <img src="./Media/9.jpeg" alt="Los Angeles" class="d-block w-100" />
+                </div>
+                <div class="carousel-item active">
+                    <img src="./Media/1.jpeg" alt="Los Angeles" class="d-block w-100" />
+                </div>
+            </div>
+        </div>
+        <!-- Caroucel End -->
+ <!--Order Section Start -->
+
+        <div class="text-center text-white pt-5 pb-5">
+            <div class="display-3">
+                Welcome to <b class="customfont">Salt'n Pepper</b>
+            </div>
+            <div class="display-3">Restaurants! Our Brands</div>
+            <div>
+                Please click our brands below for further information, reservations or
+                to order online!
+            </div>
+        </div>
+
+        <div class="bg-black d-flex justify-content-center mb-5">
+            <div class="justify-content-center row d-flex">
+                <div class="col-12 col-md-8 bg-white mb-3">
+                    <img class="img-custom img-fluid" src="./Media/img 1.webp" alt="" />
+                </div>
+
+                <div class="col col-12 text-center mt-2">
+                    <button class="btn btn-outline-light rounded-pill p-2 btn-no-hover mt-2 min-w-btn">
+                        Order Now
+                    </button>
+                </div>
+            </div>
+
+            <div class="justify-content-center row d-flex">
+                <div class="col-12 col-md-8 bg-white mb-3">
+                    <img class="bg-white col col-12 img-custom" src="./Media/img2.webp" alt="" />
+                </div>
+
+                <div class="col col-12 text-center mt-2">
+                    <button class="btn btn-outline-light rounded-pill p-2 btn-no-hover mt-2 min-w-btn">
+                        Order Now
+                    </button>
+                </div>
+            </div>
+
+            <div class="justify-content-center row d-flex">
+                <div class="col-12 col-md-8 bg-white mb-3">
+                    <img class="bg-white col col-12 img-custom" src="./Media/img3.webp" alt="" />
+                </div>
+
+                <div class="col col-12 text-center mt-2">
+                    <button class="btn btn-outline-light rounded-pill p-2 btn-no-hover mt-2 min-w-btn">
+                        Reserve a Table
+                    </button>
+                </div>
+            </div>
+
+            <div class="justify-content-center row d-flex">
+                <div class="col-12 col-md-8 bg-white mb-3">
+                    <img class="bg-white col col-12 img-custom img-fluid" src="./Media/img4.webp" alt="" />
+                </div>
+
+                <div class="col col-12 text-center mt-2">
+                    <button class="btn btn-outline-light rounded-pill p-2 btn-no-hover mt-2 min-w-btn">
+                        Order Now
+                    </button>
+                </div>
+            </div>
+        </div>
+ <!--Order Section End -->
+<!--Dual Card And Text Start -->
+
+        <div class="container pb-5">
+            <div class="row">
+                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                    <div class="text-center text-white">
+                        <h2>
+                            <b>Salt'n Pepper</b>
+                            <br />Restaurant Franchises
+                        </h2>
+                        <p>
+                            Each of our franchises are individually managed. For further
+                            details, kindly contact them directly.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12">
+                    <div>
+                        <img src="./Media/18.jpeg" />
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12">
+                    <div class="text-white">
+                        <div class="text-danger">Faisalabad</div>
+                        <h3>
+                            <b>Salt'n Pepper</b>
+                            Restaurant
+                        </h3>
+                        <div>
+                            <i class="bi bi-geo-alt"></i>
+                            4-Kohinoor City, Faisalabad
+                        </div>
+                        <div><i class="bi bi-telephone-fill"></i> Ph:041-8711404</div>
+                        <button
+                            class="btn btn-outline-light d-inline-flex align-items-center gap-2 rounded-pill min-w-btn">
+                            Get Direction
+                            <span class="bg-white rounded-circle d-flex align-items-center justify-content-center"
+                                style="width: 24px; height: 24px">
+                                <i class="bi bi-arrow-right text-danger"></i>
+                            </span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12">
+                    <div class="text-white mt-2">
+                        <div class="text-danger">Bahawalpur</div>
+                        <h3>
+                            <b>Salt'n Pepper</b>
+                            Restaurant
+                        </h3>
+                        <div>
+                            <i class="bi bi-geo-alt"></i>
+                            D.C Chowk, opposite Commissioner House, Bahawalpur
+                        </div>
+                        <div><i class="bi bi-telephone-fill"></i> Ph: 062-2740271-2</div>
+                        <button
+                            class="btn btn-outline-light d-inline-flex align-items-center gap-2 rounded-pill min-w-btn">
+                            Get Direction
+                            <span class="bg-white rounded-circle d-flex align-items-center justify-content-center"
+                                style="width: 24px; height: 24px">
+                                <i class="bi bi-arrow-right text-danger"></i>
+                            </span>
+                        </button>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12">
+                    <div>
+                        <img src="./Media/17.jpeg" />
+                    </div>
+                </div>
+            </div>
+        </div>
+<!--Dual Card And Text End -->
+<!-- Cards And Contents Start-->
+
+        <div class="text-center text-white pt-5">
+            <div class="display-3">
+                <b class="font">Salt'n Pepper</b>
+            </div>
+            <div class="display-3">Express Franchises</div>
+        </div>
+
+        <div class="row d-flex align-items-center" style="margin-right: 120px; margin-left: 120px">
+            <div class="col-lg-4 col-md-12 col-sm-12 col-xs-12 text-center mt-5">
+                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                    <img class="branches-img" src="./Media/31.jpeg" alt="" />
+                </div>
+
+                <div class="mt-2">
+                    <div class="text-white">
+                        <div class="text-danger">SARGODHA</div>
+                        <h3>
+                            <b>Salt'n Pepper</b>
+                            Express
+                        </h3>
+                        <div>
+                            <i class="bi bi-geo-alt"></i>
+                            Opposite Sargodha Arts Council Babar Road
+                        </div>
+                        <div class="mt-2 mb-4">
+                            <div><i class="bi bi-telephone-fill"></i> Ph: 048-3725500</div>
+                        </div>
+                        <button
+                            class="btn btn-outline-light d-inline-flex align-items-center gap-2 rounded-pill min-w-btn">
+                            Get Direction
+                            <span class="bg-white rounded-circle d-flex align-items-center justify-content-center"
+                                style="width: 24px; height: 24px">
+                                <i class="bi bi-arrow-right text-danger"></i>
+                            </span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-12 col-sm-12 col-xs-12 text-center mt-5">
+                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                    <img class="branches-img" src="./Media/27.jpeg" alt="" />
+                </div>
+
+                <div class="mt-2">
+                    <div class="text-white">
+                        <div class="text-danger">JHELUM</div>
+                        <h3>
+                            <b>Salt'n Pepper</b>
+                            Express
+                        </h3>
+                        <div>
+                            <i class="bi bi-geo-alt"></i>
+                            Opposite Dancing Fountain Gallery 2 Citi Housing Jhelum,
+                        </div>
+                        <div class="mt-2 mb-4">
+                            <div><i class="bi bi-telephone-fill"></i> Ph: 0307-7675555</div>
+                        </div>
+                        <button
+                            class="btn btn-outline-light d-inline-flex align-items-center gap-2 rounded-pill min-w-btn">
+                            Get Direction
+                            <span class="bg-white rounded-circle d-flex align-items-center justify-content-center"
+                                style="width: 24px; height: 24px">
+                                <i class="bi bi-arrow-right text-danger"></i>
+                            </span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-12 col-sm-12 col-xs-12 text-center mt-5">
+                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                    <img class="branches-img" src="./Media/30.jpeg" alt="" />
+                </div>
+
+                <div class="mt-2">
+                    <div class="text-white">
+                        <div class="text-danger">FAISAL TOWN</div>
+                        <h3>
+                            <b>Salt'n Pepper</b>
+                            Express
+                        </h3>
+                        <div>
+                            <i class="bi bi-geo-alt"></i>
+                            34-C Abul Hassan Isfahani Rd, Faisal Town,Lahore
+                        </div>
+                        <div class="mt-2 mb-4">
+                            <div>
+                                <i class="bi bi-telephone-fill"></i> Ph: 042-111-100-678
+                            </div>
+                        </div>
+                        <button
+                            class="btn btn-outline-light d-inline-flex align-items-center gap-2 rounded-pill min-w-btn">
+                            Get Direction
+                            <span class="bg-white rounded-circle d-flex align-items-center justify-content-center"
+                                style="width: 24px; height: 24px">
+                                <i class="bi bi-arrow-right text-danger"></i>
+                            </span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-12 col-sm-12 col-xs-12 text-center mt-5">
+                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                    <img class="branches-img" src="./Media/29.jpeg" alt="" />
+                </div>
+
+                <div class="mt-2">
+                    <div class="text-white">
+                        <div class="text-danger">DHA</div>
+                        <h3>
+                            <b>Salt'n Pepper</b>
+                            Express
+                        </h3>
+                        <div>
+                            <i class="bi bi-geo-alt"></i>
+                            93-Y Phase III, DHA,Lahore
+                        </div>
+                        <div class="mt-2 mb-4">
+                            <div>
+                                <i class="bi bi-telephone-fill"></i> Ph: 042-111-100-678
+                            </div>
+                        </div>
+                        <button
+                            class="btn btn-outline-light d-inline-flex align-items-center gap-2 rounded-pill min-w-btn">
+                            Get Direction
+                            <span class="bg-white rounded-circle d-flex align-items-center justify-content-center"
+                                style="width: 24px; height: 24px">
+                                <i class="bi bi-arrow-right text-danger"></i>
+                            </span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-12 col-sm-12 col-xs-12 text-center mt-5">
+                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                    <img class="branches-img" src="./Media/28.jpeg" alt="" />
+                </div>
+
+                <div class="mt-2">
+                    <div class="text-white">
+                        <div class="text-danger">BAHRIA TOWN</div>
+                        <h3>
+                            <b>Salt'n Pepper</b>
+                            Express
+                        </h3>
+                        <div>
+                            <i class="bi bi-geo-alt"></i>
+                            Arwa Heights Building 19 Nishtar Block, Sector E, Bahria Town
+                            Lahore
+                        </div>
+                        <div class="mt-2 mb-4">
+                            <div>
+                                <i class="bi bi-telephone-fill"></i> Ph: 042-111-100-678
+                            </div>
+                        </div>
+                        <button
+                            class="btn btn-outline-light d-inline-flex align-items-center gap-2 rounded-pill min-w-btn">
+                            Get Direction
+                            <span class="bg-white rounded-circle d-flex align-items-center justify-content-center"
+                                style="width: 24px; height: 24px">
+                                <i class="bi bi-arrow-right text-danger"></i>
+                            </span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-12 col-sm-12 col-xs-12 text-center mt-5">
+                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                    <img class="branches-img" src="./Media/26.jpeg" alt="" />
+                </div>
+
+                <div class="mt-2">
+                    <div class="text-white">
+                        <div class="text-danger">GUJAR KHAN</div>
+                        <h3>
+                            <b>Salt'n Pepper</b>
+                            Restaurant
+                        </h3>
+                        <div>
+                            <i class="bi bi-geo-alt"></i>
+                            New Metro City Gujar Khan
+                        </div>
+                        <div class="mt-2 mb-4">
+                            <div><i class="bi bi-telephone-fill"></i> Ph: 0321-1114965</div>
+                        </div>
+                        <button
+                            class="btn btn-outline-light d-inline-flex align-items-center gap-2 rounded-pill min-w-btn">
+                            Get Direction
+                            <span class="bg-white rounded-circle d-flex align-items-center justify-content-center"
+                                style="width: 24px; height: 24px">
+                                <i class="bi bi-arrow-right text-danger"></i>
+                            </span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-12 col-sm-12 col-xs-12 text-center mt-5">
+                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                    <img class="branches-img" src="./Media/5.jpeg" alt="" />
+                </div>
+
+                <div class="mt-2">
+                    <div class="text-white">
+                        <div class="text-danger">LAHORE</div>
+                        <h3>
+                            <b>Salt'n Pepper</b>
+                            Express
+                        </h3>
+                        <div>
+                            <i class="bi bi-geo-alt"></i>
+                            Shop no.5, Arcade Block, Fortress Stadium, Lahore
+                        </div>
+                        <div class="mt-2 mb-4">
+                            <div>
+                                <i class="bi bi-telephone-fill"></i> Ph: 042-366-23-100
+                            </div>
+                        </div>
+                        <button
+                            class="btn btn-outline-light d-inline-flex align-items-center gap-2 rounded-pill min-w-btn">
+                            Get Direction
+                            <span class="bg-white rounded-circle d-flex align-items-center justify-content-center"
+                                style="width: 24px; height: 24px">
+                                <i class="bi bi-arrow-right text-danger"></i>
+                            </span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-12 col-sm-12 col-xs-12 text-center mt-5">
+                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                    <img class="branches-img" src="./Media/10.jpeg" alt="" />
+                </div>
+
+                <div class="mt-2">
+                    <div class="text-white">
+                        <div class="text-danger">GUJRAT</div>
+                        <h3>
+                            <b>Salt'n Pepper</b>
+                            Express
+                        </h3>
+                        <div>
+                            <i class="bi bi-geo-alt"></i>
+                            Service Mor, Gujrat
+                        </div>
+                        <div class="mt-2 mb-4">
+                            <div><i class="bi bi-telephone-fill"></i> Ph: 0311-1124600</div>
+                        </div>
+                        <button
+                            class="btn btn-outline-light d-inline-flex align-items-center gap-2 rounded-pill min-w-btn">
+                            Get Direction
+                            <span class="bg-white rounded-circle d-flex align-items-center justify-content-center"
+                                style="width: 24px; height: 24px">
+                                <i class="bi bi-arrow-right text-danger"></i>
+                            </span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-12 col-sm-12 col-xs-12 text-center mt-5">
+                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                    <img class="branches-img" src="./Media/4.jpeg" alt="" />
+                </div>
+
+                <div class="mt-2">
+                    <div class="text-white">
+                        <div class="text-danger">SAHIWAL</div>
+                        <h3>
+                            <b>Salt'n Pepper</b>
+                            Express
+                        </h3>
+                        <div>
+                            <i class="bi bi-geo-alt"></i>
+                            Opposite Main Gate Police Line, Sahiwal
+                        </div>
+                        <div class="mt-2 mb-4">
+                            <div><i class="bi bi-telephone-fill"></i> Ph: 040-4515485</div>
+                        </div>
+                        <button
+                            class="btn btn-outline-light d-inline-flex align-items-center gap-2 rounded-pill min-w-btn">
+                            Get Direction
+                            <span class="bg-white rounded-circle d-flex align-items-center justify-content-center"
+                                style="width: 24px; height: 24px">
+                                <i class="bi bi-arrow-right text-danger"></i>
+                            </span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 text-center mt-5 mb-5">
+                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                    <img class="branches-img" src="./Media/3.jpeg" alt="" />
+                </div>
+
+                <div class="mt-2">
+                    <div class="text-white">
+                        <div class="text-danger">BUREWALA</div>
+                        <h3>
+                            <b>Salt'n Pepper</b>
+                            Express
+                        </h3>
+                        <div>
+                            <i class="bi bi-geo-alt"></i>
+                            The Empire Mall, Canal Road, Burewala
+                        </div>
+                        <div class="mt-2 mb-4">
+                            <div><i class="bi bi-telephone-fill"></i> Ph: 0318-4900832</div>
+                        </div>
+                        <div class="mb-4">
+                            <i class="bi bi-telephone-fill"></i> Ph: 067-3205644
+                        </div>
+                    </div>
+                    <button class="btn btn-outline-light d-inline-flex align-items-center gap-2 rounded-pill min-w-btn">
+                        Get Direction
+                        <span class="bg-white rounded-circle d-flex align-items-center justify-content-center"
+                            style="width: 24px; height: 24px">
+                            <i class="bi bi-arrow-right text-danger"></i>
+                        </span>
+                    </button>
+                </div>
+            </div>
+        </div>
+<!-- Cards And Contents End-->
+<!-- Single Card And Content Start -->
+        <div class="mt-5 mb-5">
+            <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="text-center text-white">
+                    <h2>
+                        <b>Salt'n Pepper</b>
+                        <br />Village Franchise
+                    </h2>
+                </div>
+            </div>
+        </div>
+
+        <div class="row mb-5">
+            <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12">
+                <div>
+                    <img style="height: 500px" src="./Media/12.jpeg" />
+                </div>
+            </div>
+            <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12">
+                <div class="text-white">
+                    <div class="text-danger mt-2 mb-3">GUJRANWALA</div>
+                    <h3>
+                        <b>Salt'n Pepper</b>
+                        Village
+                    </h3>
+                    <div class="mt-5">
+                        <i class="bi bi-geo-alt"></i>
+                        Adjacent to Rida Marquees /DHA Main Gate, GT Road Gujranwala Cantt
+                    </div>
+                    <div><i class="bi bi-telephone-fill"></i> Ph:041-8711404</div>
+
+                    <button class="btn btn-success d-flex align-items-center gap-2 rounded-pill p-2 min-w-btn mt-5">
+                        Get Direction
+                        <span class="bg-white rounded-circle d-flex align-items-center justify-content-center"
+                            style="width: 24px; height: 24px">
+                            <i class="bi bi-arrow-right text-success"></i>
+                        </span>
+                    </button>
+                </div>
+            </div>
+        </div>
+<!-- Single Card And Content End -->
+
+<!-- Location Start-->
+        <div class="text-center text-white pt-5">
+            <div class="display-3">
+                <b class="customfont">Salt'n Pepper</b>
+            </div>
+            <div class="display-3">
+                Express Franchises
+                <div style="font-size: large">(Opening Soon)</div>
+            </div>
+        </div>
+        <div class="row d-flex align-items-center justify-content-center text-center gap-2">
+            <div class="col-4 col text-center mt-5 mb-5">
+                    <div class="bg-white">
+                        <img class="mt-3" src="./Media/img7.webp" alt="" />
+                        <div class="mt-3">
+                            <div class="text-black">
+                                <div class="text-danger letters mb-2">OPENING SOON</div>
+                                <div class="text-black card-letter">
+                                    <b>Salt'n Pepper</b> Express <br />
+                                    Blue World City <br />
+                                    Rawalpindi
+                                </div>
+                            </div>
+                        </div>
+                </div>
+            </div>
+
+            <div class="col-4 col text-center mt-5 mb-5">
+                <div>
+                    <div class="bg-white">
+                        <img class="mt-3" src="./Media/img7.webp" alt="" />
+                        <div class="mt-3">
+                            <div class="text-black">
+                                <div class="text-danger letters mb-2">OPENING SOON</div>
+                                <div class="text-black card-letter">
+                                    <b>Salt'n Pepper</b> Express <br />
+                                    Al-Jalil Garden <br />
+                                    Sharqpur
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-4 col text-center mt-5 mb-5">
+                <div>
+                    <div class="bg-white">
+                        <img class="mt-3" src="./Media/img7.webp" alt="" />
+                        <div class="mt-3">
+                            <div class="text-black">
+                                <div class="text-danger letters mb-2">OPENING SOON</div>
+                                <div class="text-black card-letter">
+                                    <b>Salt'n Pepper</b> Express <br />
+                                    Al-Jalil Garden <br />
+                                    Sadhoke
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-4 col text-center mt-5 mb-5">
+                <div>
+                    <div class="bg-white">
+                        <img class="mt-3" src="./Media/img7.webp" alt="" />
+                        <div class="mt-3">
+                            <div class="text-black">
+                                <div class="text-danger letters mb-2">OPENING SOON</div>
+                                <div class="text-black card-letter">
+                                    <b>Salt'n Pepper</b> Express <br />
+                                    Al-Jalil Garden <br />
+                                    Sheikhupura
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-4 col text-center mt-5 mb-5">
+                <div>
+                    <div class="bg-white">
+                        <img class="mt-3" src="./Media/img7.webp" alt="" />
+                        <div class="mt-3">
+                            <div class="text-black">
+                                <div class="text-danger letters mb-2">OPENING SOON</div>
+                                <div class="text-black card-letter">
+                                    <b>Salt'n Pepper</b> Express <br />
+                                    <br />
+                                    Okara
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-4 col text-center mt-5 mb-5">
+                <div>
+                    <div class="bg-white">
+                        <img class="mt-3" src="./Media/img7.webp" alt="" />
+                        <div class="mt-3">
+                            <div class="text-black">
+                                <div class="text-danger letters mb-2">OPENING SOON</div>
+                                <div class="text-black card-letter">
+                                    <b>Salt'n Pepper</b> Express <br />
+                                    <br />
+                                    Kharian
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+<!-- Location End-->
+
+<!-- Footer Start-->
+        <div class="row pb-5" style="background-color: rgba(211, 211, 211, 0.13)">
+            <div class="col-4 col-lg-4 col-sm-12 col-md-12 text-center">
+                <div class="mb-3 mt-5">
+                    <img src="./Media/39.jpeg" alt="" />
+                </div>
+                <div class="text-secondary ps-5 pe-5 text-start ms-5 me-5">
+                    The Salt’n Pepper Restaurant are an example of gracious dinning,
+                    outstanding service, extraordinary classic and contemporary cuisine.
+                    The restaurants have become the ultimate dinning destinations in
+                    Lahore. From family occasions to business dinner and moments of the
+                    heart, this place is where unforgettable memories are made.
+                </div>
+                <div class="mt-3">
+                    <a class="text-secondary text-decoration-none" href="#">Terms & conditions</a>
+                    <a class="text-secondary text-decoration-none" href="#">Privacy policy</a>
+                </div>
+            </div>
+
+            <div class="col-2 col-lg-2 col-sm-12 col-md-12 text-center">
+                <div class="text-white mt-5">
+                    <b>Side Links</b>
+                    <br />
+                    <br />
+                    <div>
+                        <a class="foot-links text-secondary" href="#">Home</a>
+                        <br />
+                        <br />
+                        <a class="foot-links text-secondary" href="#">About Us</a>
+                        <br />
+                        <br />
+                        <a class="foot-links text-secondary" href="#">Publications</a>
+                        <br />
+                        <br />
+                        <a class="foot-links text-secondary" href="#">Get a Franchise</a>
+                        <br />
+                        <br />
+                        <a class="foot-links text-secondary" href="#">Feedback</a>
+                        <br />
+                        <br />
+                        <a class="foot-links text-secondary" href="#">Contact us</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-3 col-lg-3 col-sm-12 col-md-12 text-center">
+                <div class="mt-5 text-white text-start">
+                    <b>Contact Us</b> <br />
+                    <br />
+                    <div>
+                        <div class="text-secondary">
+                            <b class="text-white">Head office Address</b><br />
+                            Foodconsults (Pvt) Ltd 23-Usman Block, New GardenTown, Lahore,
+                            Pakistan <br />
+                            <br />
+                        </div>
+
+                        <div class="text-secondary">
+                            <b class="text-white">Head office number</b> <br />
+                            +92 42 358 509 31 <br />
+                            +92 42 358 509 30 <br />
+                            <br />
+                        </div>
+                        <div class="text-secondary">
+                            <b class="text-white">Email Address</b> <br />
+                            snpfood@brain.net.pk <br />
+                            <br />
+                        </div>
+                        <div class="text-secondary">
+                            <b class="text-white">Free delivery number</b> <br />
+                            +92 42 111 100 678 <br />
+                            +92 03 111 444 610 <br />
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-3 col-lg-3 col-sm-12 col-md-12 text-start">
+                <div class="text-white mt-5">
+                    <b>Follow Us</b> <br />
+                    <br />
+                </div>
+                <div class="d-inline-flex gap-2 mb-3">
+                    <div class="bg-danger d-flex justify-content-center align-items-center"
+                        style="width: 40px; height: 40px; border-radius: 100px">
+                        <i class="bi bi-facebook text-white"></i>
+                    </div>
+
+                    <div class="bg-danger d-flex justify-content-center align-items-center"
+                        style="width: 40px; height: 40px; border-radius: 100px">
+                        <i class="bi bi-instagram text-white"></i>
+                    </div>
+
+                    <div class="bg-danger d-flex justify-content-center align-items-center"
+                        style="width: 40px; height: 40px; border-radius: 100px">
+                        <i class="bi bi-twitter-x text-white"></i>
+                    </div>
+                </div>
+
+                <div class="mt-2">
+                    <a href="#"><img src="./Media/img5.webp" alt="" /></a>
+                </div>
+                <div class="mt-2">
+                    <a href="#"><img src="./Media/img6.webp" alt="" /></a>
+                </div>
+            </div>
+        </div>
+<!-- Footer End-->
+
+    </div>
+</body>
+
+</html>
